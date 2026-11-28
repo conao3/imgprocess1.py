@@ -1,4 +1,12 @@
-# imgprocess1.py
+<p align="center"><img src="docs/assets/banner.png" alt="imgprocess1.py: Show your webcam feed in a window with Python and OpenCV" width="880"></p>
+
+<p align="center"><strong>Show your webcam feed in a window with Python and OpenCV</strong></p>
+
+<p align="center"><a href="https://github.com/conao3/imgprocess1.py/stargazers"><img src="https://img.shields.io/github/stars/conao3/imgprocess1.py?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#installation">Install</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+<h1>imgprocess1.py</h1>
 
 A simple webcam capture and display tool built with OpenCV.
 
