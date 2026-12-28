@@ -1,54 +1,34 @@
 <p align="center"><img src="docs/assets/banner.png" alt="imgprocess1.py: Show your webcam feed in a window with Python and OpenCV" width="880"></p>
-
 <p align="center"><strong>Show your webcam feed in a window with Python and OpenCV</strong></p>
-
-<p align="center"><a href="https://github.com/conao3/imgprocess1.py/stargazers"><img src="https://img.shields.io/github/stars/conao3/imgprocess1.py?style=flat" alt="GitHub stars"></a></p>
-
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/imgprocess1.py" alt="License"></a> <a href="https://github.com/conao3/imgprocess1.py/stargazers"><img src="https://img.shields.io/github/stars/conao3/imgprocess1.py?style=flat" alt="GitHub stars"></a></p>
 <p align="center"><a href="#installation">Install</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
 
-<h1>imgprocess1.py</h1>
-
-A simple webcam capture and display tool built with OpenCV.
-
-## Overview
-
-This project provides a minimal Python script for capturing video from your webcam and displaying it in real-time. Press the ESC key to exit.
-
-## Requirements
-
-- Python 3.6+
-- OpenCV (`opencv-python`)
-- NumPy
+Testing a webcam or prototyping a computer vision pipeline starts with verifying that OpenCV can read frames from your camera device. `imgprocess1.py` provides a minimal script (`capture.py`) that opens the default webcam and displays the live video stream in a desktop window.
 
 ## Installation
 
-1. Clone the repository:
+Clone the repository and install OpenCV and NumPy:
 
 ```bash
 git clone https://github.com/conao3/imgprocess1.py.git
 cd imgprocess1.py
-```
-
-2. Install dependencies:
-
-```bash
 pip install opencv-python numpy
 ```
 
 ## Usage
 
-Run the capture script:
+Run `capture.py` to open the webcam preview window:
 
 ```bash
 python capture.py
 ```
 
-A window will open displaying the live feed from your default camera (device 0). Press ESC to close the window and exit.
+### How It Works
 
-## How It Works
-
-The script uses OpenCV's `VideoCapture` to access the webcam and continuously reads frames in a loop. Each frame is displayed using `imshow`, and the program listens for the ESC key (keycode 27) to terminate gracefully.
+- Opens camera index `0` with `cv2.VideoCapture(0)`.
+- Displays each captured frame in a window named `frame` via `cv2.imshow('frame', frame)`.
+- Press `ESC` while the window is focused to close the preview and release the camera.
 
 ## License
 
-See the repository for license information.
+Licensed under the [Apache-2.0 License](LICENSE). Copyright (c) conao3.
